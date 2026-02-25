@@ -28,7 +28,8 @@ z-index:-1;
 
 /* =================== KARARTMA =================== */
 .overlay{
-position:fixed;
+position:fixed;![walker jpg](https://github.com/user-attachments/assets/99225794-0d01-4353-92d2-b5117124fd51)
+
 width:100%;
 height:100%;
 background:rgba(0,0,0,0.65);
