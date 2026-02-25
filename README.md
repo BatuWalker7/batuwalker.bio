@@ -133,7 +133,7 @@ to{opacity:1; transform:translateY(0);}
 <p>Risk almadan kazanılmaz.</p>
 
 <a class="btn" href="https://instagram.com/batuz067" target="_blank">
-Instagram @batuz067
+Instagram @batuz_067
 </a>
 
 <div class="info">
